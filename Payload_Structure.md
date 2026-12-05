@@ -22,4 +22,4 @@ Payload sealed up and ready for flight.
 
 A 3D printed mounting structure for an integrated circuit soldered onto perfboard, mounted to the wall of a foam core board payload structure.
 
-Once you have a firm idea of how your payload will be assembled, head over to the [Calibration/Testing](Calibration.md) section to see how you can conduct some basic tests on it to make sure your sensors perform as expected!
+Once you have a firm idea of how your payload will be assembled, head over to the [Verification & Validation](Verification&Validation.md) section to see how you can conduct some basic tests on it to make sure your sensors perform as expected!
