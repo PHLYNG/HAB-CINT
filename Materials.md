@@ -15,7 +15,6 @@ The sensor package for this payload are basic but they are, either altogether or
 1. [Real Time Clock - DS3231](https://a.co/d/0bGsMs1b)
 2. [Temperature and Pressure - MS5611](https://a.co/d/01ImdkOY)
 3. [Inertial Measurement Unit - GY-521](https://a.co/d/0gLBPZdt)
-4. [SD Card Reader](https://a.co/d/002QuOu7)
 
 If all you fly in your payload is this sensor package, you will still learn a lot.
 
@@ -30,5 +29,21 @@ The graphic below visualizes IMU data in two different ways. The left hand side 
 ## Bill of Materials (BOM)
 
 Here is a BOM for some of the key items you will need for this project. Keep in mind that this is not an exhaustive list, for it assumes that you will have basic items like glue and duct tape on hand already.
+
+| Item Name | Price |
+| --- | --- |
+| [ESP32](https://a.co/d/01GqkWAz) | $16.99 |
+| [Real Time Clock - DS3231](https://a.co/d/0bGsMs1b) | $19.99 |
+| [Temperature & Pressure Sensor](https://a.co/d/01ImdkOY) | $10.99 |
+| [Inertial Measurement Unit Sensor](https://a.co/d/0gLBPZdt) | $17.99 |
+| [SD Card Reader](https://a.co/d/002QuOu7) | $6.99 |
+| [SD Card](https://a.co/d/02eMf2KH) | $16.99 |
+| [Breadboards & Jumper Cables](https://a.co/d/00AQujeS) | $9.99 |
+| [Dupont Cables (mixed lengths)](https://a.co/d/0dOwbkRx) | $13.99 |
+| [Pin Headers](https://a.co/d/0dOwbkRx) | $9.99 |
+| [Perf Board](https://a.co/d/0g7VTYvM) | $9.99 |
+| [Foam Board](https://a.co/d/0fbnsUoj) | $16.99 |
+| [Foam Padding](https://a.co/d/01xkkik8) | $14.99 |
+| [Power Bank](https://www.bestbuy.com/product/energizer-max-20000mah-15w-usb-c-3-port-universal-portable-battery-charger-power-bank-w-lcd-screen-for-smartphones-accessories-black/J36C4YXKKH) | $24.99 |
 
 Next section: [Command & Data Handling (CDH)](Microcontroller.md)
