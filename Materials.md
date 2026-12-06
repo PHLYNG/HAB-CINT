@@ -46,4 +46,6 @@ Here is a BOM for some of the key items you will need for this project. Keep in 
 | [Foam Padding](https://a.co/d/01xkkik8) | $14.99 |
 | [Power Bank](https://www.bestbuy.com/product/energizer-max-20000mah-15w-usb-c-3-port-universal-portable-battery-charger-power-bank-w-lcd-screen-for-smartphones-accessories-black/J36C4YXKKH) | $24.99 |
 
+Now that we've discussed the sensors and other materials that you will need for this project, let's take a closer look at the ESP32, which is the brain that will bring everything together.
+
 Next section: [Command & Data Handling (CDH)](Microcontroller.md)
