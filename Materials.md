@@ -1,5 +1,13 @@
 # Materials
 
+The goal, from a budget standpoint, is to keep this project between $100-$200. For CTU students, these materials will be provided to you by the Engineering Lab.
+
+For other users, what you end up spending will rely heavily on several different factors. For example: do you have some materials on hand already? Do you develop a design that doesn't require something on the list provided here?
+
+Another thing to consider is that in many cases, making a single purchase of a certain item will ensure that you have enough material for several flights. For example, most sensors are rarely sold as individual units and more typically come in packs of 2 or 5. The power bank that is listed below is relatively more expensive than AA batteries, however that particular model flew successfully in 5 different flights before it landed in water in its final flight.
+
+With that said, let's take a look at the core sensor package for your HAB payload.
+
 ## Sensor Package
 
 The sensor package for this payload are basic but they are, either altogether or some combination of, the foundation of any complex payload project you might create later on.
@@ -19,6 +27,8 @@ The graphic below visualizes IMU data in two different ways. The left hand side 
 
 ![img alt](https://github.com/PHLYNG/CTU-AE-150/blob/f84b2b25b0527a2344d09eb8b14be9175b818866/images/Screenshot%202026-10-23%20145406.png)
 
-## Basic Materials
+## Bill of Materials (BOM)
+
+Here is a BOM for some of the key items you will need for this project. Keep in mind that this is not an exhaustive list, for it assumes that you will have basic items like glue and duct tape on hand already.
 
 Next section: [Command & Data Handling (CDH)](Microcontroller.md)
