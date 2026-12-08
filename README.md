@@ -16,3 +16,4 @@
 8. [Soldering](Soldering.md)
 9. [Verification & Validation](Verification&Validation.md)
 10. [Pre-Flight/Post-Flight](Flight.md)
+11. [Acknowledgements](acknowledgements.md)
