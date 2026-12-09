@@ -34,6 +34,8 @@ You will need to connect the ESP32's VIN (5V) pin to the breadboard rail opposit
 
 The SD Card Reader, instead of SDA and SCL pins, has MISO and MOSI pins. These pins need to connect to pins 19 and 23 on the ESP32 respectively.
 
+The SD Card Reader also has CS and SCK pins that connect to the 5 and 18 pins on the ESP32 respectively.
+
 The end result should look something like this:
 
 ![image alt](https://github.com/PHLYNG/HAB-CINT/blob/8a8657c83d32f21084fcae816d20b478ab925065/images/PXL_20261029_184732134.jpg)
