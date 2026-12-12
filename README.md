@@ -3,6 +3,7 @@
 # High Altitude Ballooning (HAB)
 
 ## Calibration, Integration, and Testing (CINT) Guide
+### by Philip Alsop
 
 ### Table of Contents
 
