@@ -38,7 +38,7 @@ The SD Card Reader also has CS and SCK pins that connect to the 5 and 18 pins on
 
 The end result should look something like this:
 
-![image alt](https://github.com/PHLYNG/HAB-CINT/blob/8a8657c83d32f21084fcae816d20b478ab925065/images/PXL_20261029_184732134.jpg)
+![image alt](https://github.com/PHLYNG/HAB-CINT/blob/f9b0f857af2dce0fea7f8bb42702a5d5dec53f8a/images/PXL_20261213_213932786.jpg)
 
 Note that tidiness is critical! Having jumper cables of different lengths and colors helps with this. Establishing conventions, even if only for yourself, for what colors go with what pins is also helpful for keeping track of things and debugging if you run into any issues.
 
