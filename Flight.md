@@ -65,6 +65,23 @@ Once you have recovered your payload, there are still a few things left to do.
 
    Again, this is not a one size fits all type situation. Hopefully when you designed your payload and experiment, you had a clear idea of what kind of data you would log and how that data should be presented to other people.
    
-3. After Action Report/Lessons Learned
+2. After Action Report/Lessons Learned
    
-   This can be done even if you don't recover your payload. It could be that something happened that prevented you from recovering your payload, and it's important to document why that happened.
+   This can be done even if you don't recover your payload. It's important to think through what happened at each step of the process that contributed to the successes and failures of your project and document those things. Success is great, but failure can be just as instructive in ensuring subsequent payloads are successful.
+
+   Here are some prompts to get you thinking about lessons learned:
+   
+   1. What were the things that were successful about your payload? What contributed to that success?
+   2. What, if anything, went wrong with your payload? What were the reasons for that failure/those failures?
+   3. Which phase of the payload did you find the most enjoyable/exciting to work on?
+   4. What did you learn from your data? Is your data such that the same experiment needs to be run as is, but under different conditions? Or does your data make you ask questions that require other quantities to be recorded?
+
+## The Next Payload
+
+Congratulations! You have gone through an entire engineering cycle with your HAB payload project!
+
+I hope you learned a lot, and I also hope that you are inspired to try again.
+
+If you have any feedback for this Guide, feel free to message me on GitHuh and/or talk to your professors and I will look into making edits.
+
+Thanks for hanging in there, and good luck in all your endeavors!
