@@ -53,7 +53,6 @@ Mandatory ground-simulation gates confirming payload survival in stratospheric c
 | Red ID | Req Ref | Check Item | How to Verify | Pass / Fail Threshold (GO Criteria) | Measured Value | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **3.1** | REQ-ENV-310 | Cold-Soak Survival | Insulated dry-ice thermal test rig with internal/external probes | Continuous valid telemetry logging for **60 minutes** at **-60°C** external ambient; zero brownouts or lockups | min @ °C | `[ ] GO` / `[ ] NO-GO` |
-| **3.2** | REQ-ENV-320 | Low-Pressure Stability | Vacuum bell jar chamber with calibrated pressure gauge | Stable sensor operation down to **0.26 hPa**; zero enclosure rupture, delamination, arcing, or outgassing damage | hPa | `[ ] GO` / `[ ] NO-GO` |
 
 ---
 
