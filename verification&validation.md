@@ -77,3 +77,7 @@ Complete at the launch site immediately prior to sealing the enclosure and commi
 - **Unmitigated Issues / Notes:** ________________________________________________________
 - **Student Team Lead Signature:** _________________________ **Date / Time:** ____________
 - **Faculty / Launch Director Signature:** ____________________ **Date / Time:** ____________
+
+---
+
+Once you're done with Verification & Validation, it's time to talk about [Flight!](Flight.md)
