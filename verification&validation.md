@@ -71,7 +71,7 @@ Complete at the launch site immediately prior to sealing the enclosure and commi
 
 ## Final Flight Clearance Sign-Off
 
-**Clearance Rule:** Flight clearance is granted **only** if 100% of gates above are marked **GO** with zero unmitigated **NO-GO** items. Any **NO-GO** item must be resolved, re-verified, and documented before launch commitment.
+**Clearance Rule:** Flight clearance is granted **only** if 100% of the sections above are marked **GO** with zero unmitigated **NO-GO** items. Any **NO-GO** item must be resolved, re-verified, and documented before launch commitment.
 
 - **Final Verdict:** `[ ] FLIGHT CLEARED (GO)` | `[ ] LAUNCH HOLD (NO-GO)`
 - **Unmitigated Issues / Notes:** ________________________________________________________
